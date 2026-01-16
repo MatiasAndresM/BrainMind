@@ -1,0 +1,103 @@
+<script src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.x.x/dist/alpine.min.js" defer></script>
+
+<section
+  class="pb-16 sm:pb-24 md:pb-32 bg-[url('https://raw.githubusercontent.com/prebuiltui/prebuiltui/main/assets/hero/bg-with-grid.png')] bg-cover bg-center bg-no-repeat text-slate-800 text-sm">
+
+  <h1 class="text-2xl sm:text-3xl font-semibold text-black text-center mx-auto mt-12 sm:mt-16 px-4">
+    Productividad basada en carga mental, no en intuición
+  </h1>
+
+  <p class="text-sm sm:text-md text-gray-800 text-center mt-2 max-w-md mx-auto px-4">
+    <strong>BrainMind analiza el impacto cognitivo real de las tareas diarias</strong> y lo convierte en información
+    clara para prevenir el agotamiento y mejorar el rendimiento individual y del equipo.
+  </p>
+
+  <div x-data="setup()"
+    class="flex flex-col-reverse md:flex-row gap-6 md:gap-10 px-4 sm:px-6 md:px-12 lg:px-20 xl:px-32 mt-10 sm:mt-16">
+
+    <!-- TABS -->
+    <div class="w-full md:w-auto">
+      <ul class="flex md:flex-col gap-3 sm:gap-4 my-4 w-full md:w-96 overflow-x-auto md:overflow-visible">
+
+        <template x-for="(tab, index) in tabs" :key="index">
+          <li @click="activeTab = index" class="cursor-pointer p-3 rounded-xl transition-all min-w-[220px] md:min-w-0"
+            :class="activeTab === index 
+              ? 'bg-white shadow-sm' 
+              : 'hover:bg-white'">
+
+            <h3 class="text-sm sm:text-base md:text-2xl font-semibold" :class="activeTab === index 
+                ? 'bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-purple-500'
+                : 'text-slate-800'" x-text="tab.title">
+            </h3>
+
+            <p class="text-xs sm:text-sm mt-1 leading-snug"
+              :class="activeTab === index ? 'text-slate-600' : 'text-slate-500'" x-text="tab.description">
+            </p>
+
+          </li>
+        </template>
+
+      </ul>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="w-full md:w-[700px] bg-white text-center rounded-xl overflow-hidden">
+
+      <div class="w-full p-4 sm:p-6 md:p-10 rounded-xl bg-gradient-to-r shadow-lg shadow-blue-700/60"
+        :class="tabs[activeTab].gradient">
+
+        <img class="mx-auto rounded-2xl shadow-md shadow-gray-400/60"
+          :class="tabs[activeTab].imgClass + ' w-full sm:w-auto h-48 sm:h-60 md:h-60'" :src="tabs[activeTab].image"
+          :alt="tabs[activeTab].title">
+      </div>
+
+      <!-- TEXTO DINÁMICO ABAJO -->
+      <h2 class="text-black mt-4 sm:mt-6 text-base sm:text-lg font-semibold px-4 sm:px-6 pb-6"
+        x-text="tabs[activeTab].texto">
+      </h2>
+
+    </div>
+  </div>
+</section>
+
+<script>
+  function setup() {
+    return {
+      activeTab: 0,
+      tabs: [
+        {
+          title: "Medición de carga mental",
+          description: "Sabé cuándo el día está saturado antes de que lo sientas.",
+          image: "../static/img/cargamental.png",
+          gradient: "from-[#1f4b91] to-[#a832ed]",
+          imgClass: "md:w-[600px]",
+          texto: "Estima la carga mental diaria teniendo en cuenta las tareas registradas, permitiendo anticipar picos de desgaste y tomar decisiones inteligentes sobre la distribución del trabajo.",
+        },
+        {
+          title: "Carga mental por proyecto",
+          description: "No todos los proyectos pesan igual.",
+          image: "../static/img/metri.png",
+          gradient: "from-[#911f60] to-[#a832ed]",
+          imgClass: "md:w-[500px]",
+          texto: "BrainMind suma la carga mental de las tareas asociadas a cada proyecto, permitiendo identificar cuáles generan mayor desgaste cognitivo y requieren ajustes en planificación, prioridades o recursos.",
+        },
+        {
+          title: "Rendimiento vs Carga mental",
+          description: "Buscar el equilibrio entre resultados y desgaste.",
+          image: "../static/img/rvscm.png",
+          gradient: "from-[#1f4b91] to-[#a832ed]",
+          imgClass: "w-full",
+          texto: "Compará cómo evoluciona el rendimiento frente al esfuerzo mental y detectá puntos críticos antes de que impacten en la salud y rendimiento del equipo.",
+        },
+        {
+          title: "Recomendaciones",
+          description: "No solo medimos. Te ayudamos a mejorar las desiciones.",
+          image: "../static/img/recomendacion.png",
+          gradient: "from-[#911f60] to-[#a832ed]",
+          imgClass: "w-full",
+          texto: "El sistema transforma datos en sugerencias claras, facilitando decisiones que equilibran productividad y sostenibilidad del equipo.",
+        }
+      ]
+    }
+  }
+</script>

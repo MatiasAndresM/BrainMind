@@ -1,0 +1,97 @@
+<section id="contacto"
+  class=" flex flex-col bg-[url(../static/img/fondo2.png)] bg-cover lg:flex-row items-center justify-between mt-10 gap-16 lg:gap-20 w-full px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 pb-16 text-slate-800">
+
+  <!-- Texto lateral -->
+  <div class="w-full lg:w-1/2 mt-20 lg:mt-32">
+    <div
+      class="flex max-w-sm rounded-xl bg-gradient-to-tr from-violet-300 to-blue-300 p-0.5 shadow-lg mb-5 text-center">
+      <span class="flex-1 font-semibold text-sm bg-white px-1 py-1 rounded-xl">Mejora la productividad de forma
+        inteligente</span>
+    </div>
+    <h1 class="text-3xl sm:text-4xl md:text-[54px] font-semibold leading-snug md:leading-[4.2rem] max-w-lg text-black">
+      Demos juntos el salto hacia una nueva productividad
+    </h1>
+    <p class="text-sm sm:text-base mt-4 max-w-md text-slate-700">
+      <strong>Contactanos hoy y descubrí cómo medir la carga cognitiva de tu organización</strong> puede transformar el
+      bienestar, el
+      compromiso y los resultados de tu empresa.
+    </p>
+  </div>
+
+  <!-- Formulario -->
+  <div class="w-full lg:w-1/2 mt-32">
+    <form action="/contact" method="POST"
+      class="bg-white  p-6 sm:p-8 rounded-2xl shadow-lg shadow-blue-600/20 flex flex-col text-sm text-slate-800 border border-gray-300">
+
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center text-slate-900">Contactanos</h2>
+      <p class="text-xs sm:text-sm text-gray-500 pb-6 sm:pb-8 text-center">
+        O simplemente contáctanos en <span class="text-blue-600">info@brainmai.com</span>
+      </p>
+      {% if success %}
+      <div class="bg-green-100 text-green-800 p-3 rounded-lg mb-4 text-center">
+        ✅ Tu mensaje fue enviado correctamente.
+      </div>
+      {% endif %}
+
+
+      <!-- Full Name -->
+      <div class="w-full mb-4">
+        <label for="name" class="font-medium text-slate-700">Nombre y Apellido *</label>
+        <div
+          class="flex items-center mt-2 h-11 pl-3 border border-slate-300 rounded-full focus-within:ring-2 focus-within:ring-indigo-400 overflow-hidden">
+          <input id="name" type="text" name="name" class="h-full px-3 w-full outline-none bg-transparent"
+            placeholder="Nombre y Apellido" required>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="w-full mb-4">
+        <label for="email" class="font-medium text-slate-700">Email *</label>
+        <div
+          class="flex items-center mt-2 h-11 pl-3 border border-slate-300 rounded-full focus-within:ring-2 focus-within:ring-indigo-400 overflow-hidden">
+          <input id="email" type="email" name="email" class="h-full px-3 w-full outline-none bg-transparent"
+            placeholder="tuemail@123.com" required>
+        </div>
+      </div>
+
+      <div class="w-full mb-4">
+        <label for="enterprise" class="font-medium text-slate-700">Nombre de la compañia *</label>
+        <div
+          class="flex items-center mt-2 h-11 pl-3 border border-slate-300 rounded-full focus-within:ring-2 focus-within:ring-indigo-400 overflow-hidden">
+          <input id="enterprise" type="text" name="enterprise" class="h-full px-3 w-full outline-none bg-transparent"
+            placeholder="Nombre de la compañia" required>
+        </div>
+      </div>
+
+      <div class="w-full mb-4">
+        <label for="industry" class="font-medium text-slate-700">Industria de la compañia *</label>
+        <div
+          class="flex items-center mt-2 h-11 pl-3 border border-slate-300 rounded-full focus-within:ring-2 focus-within:ring-indigo-400 overflow-hidden">
+          <input id="industry" type="text" name="industry" class="h-full px-3 w-full outline-none bg-transparent"
+            placeholder="Ejemplo: Tech" required>
+        </div>
+      </div>
+
+      <div class="w-full mb-4">
+        <label for="scale" class="font-medium text-slate-700">Escala de la compañia *</label>
+        <div
+          class="flex items-center mt-2 h-11 pl-3 border border-slate-300 rounded-full focus-within:ring-2 focus-within:ring-indigo-400 overflow-hidden">
+          <input id="scale" type="text" name="scale" class="h-full px-3 w-full outline-none bg-transparent"
+            placeholder="Entre 15 y 80 empleados" required>
+        </div>
+      </div>
+
+
+      <!-- Botón -->
+      <button type="submit"
+        class="flex items-center justify-center gap-2 bg-indigo-700 hover:bg-indigo-600 text-white py-2.5 rounded-full transition">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+          <path fill="currentColor"
+            d="M20.04 2.323c1.016-.355 1.992.621 1.637 1.637l-5.925 16.93c-.385 1.098-1.915 1.16-2.387.097l-2.859-6.432l4.024-4.025a.75.75 0 0 0-1.06-1.06l-4.025 4.024l-6.432-2.859c-1.063-.473-1-2.002.097-2.387z" />
+        </svg>
+        Enviar
+
+      </button>
+    </form>
+  </div>
+</section>

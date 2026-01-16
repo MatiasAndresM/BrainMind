@@ -1,0 +1,354 @@
+{% extends './base.html' %}
+
+{% block content %}
+
+
+<div class="bg-white py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="mx-auto grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+      <div>
+        <h2 class="text-lg font-semibold leading-8 tracking-tight text-blue-600">BrainMind</h2>
+        <p class="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Todo lo que BrainMind hace por tu
+          equipo</p>
+        <p class="mt-6 text-base leading-7 text-gray-600">Una plataforma que conecta gestión del trabajo, carga mental y
+          rendimiento para tomar mejores decisiones y prevenir la saturación mental.</p>
+      </div>
+      <dl
+        class="col-span-2 grid grid-cols-1 gap-x-8 gap-y-10 text-base leading-7 text-gray-600 sm:grid-cols-2 lg:gap-y-16">
+
+        <div class="relative pl-9">
+          <dt class="font-semibold text-gray-900">
+            <svg class="absolute top-1 left-0 h-5 w-5 text-indigo-500" x-description="Heroicon name: mini/check"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Gestión de tareas
+          </dt>
+          <dd class="mt-2">Creá y organizá tareas con una interfaz clara y familiar, pensada para que el equipo se
+            enfoque en ejecutar sin fricción ni complejidad innecesaria.</dd>
+        </div>
+
+        <div class="relative pl-9">
+          <dt class="font-semibold text-gray-900">
+            <svg class="absolute top-1 left-0 h-5 w-5 text-indigo-500" x-description="Heroicon name: mini/check"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Gestión de proyectos
+          </dt>
+          <dd class="mt-2">Visualizá proyectos completos con seguimiento por sprints, tareas finalizadas y progreso
+            general, manteniendo claridad sobre el estado real del trabajo.</dd>
+        </div>
+
+        <div class="relative pl-9">
+          <dt class="font-semibold text-gray-900">
+            <svg class="absolute top-1 left-0 h-5 w-5 text-indigo-500" x-description="Heroicon name: mini/check"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Medición de carga mental
+          </dt>
+          <dd class="mt-2">Cada tarea incluye un nivel de carga cognitiva.
+            La carga total de un proyecto se calcula automáticamente sumando el esfuerzo mental de sus tareas,
+            permitiendo detectar proyectos que realmente pesan más de lo que aparentan.</dd>
+        </div>
+
+        <div class="relative pl-9">
+          <dt class="font-semibold text-gray-900">
+            <svg class="absolute top-1 left-0 h-5 w-5 text-indigo-500" x-description="Heroicon name: mini/check"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Bloques de tiempo inteligentes
+          </dt>
+          <dd class="mt-2">Planificá bloques de trabajo considerando el bienestar mental del equipo.
+            BrainMind sugiere pausas estratégicas para maximizar el foco, reducir la fatiga y sostener la productividad
+            en el tiempo.</dd>
+        </div>
+
+        <div class="relative pl-9">
+          <dt class="font-semibold text-gray-900">
+            <svg class="absolute top-1 left-0 h-5 w-5 text-indigo-500" x-description="Heroicon name: mini/check"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Calendario
+          </dt>
+          <dd class="mt-2">Registrá fechas clave, entregas y hitos de proyectos en un calendario centralizado para
+            mantener visibilidad y anticipación en todo el equipo.</dd>
+        </div>
+
+        <div class="relative pl-9">
+          <dt class="font-semibold text-gray-900">
+            <svg class="absolute top-1 left-0 h-5 w-5 text-indigo-500" x-description="Heroicon name: mini/check"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Dashboard de análisis
+          </dt>
+          <dd class="mt-2">Visualizá métricas clave como:carga mental por usuario, carga mental por equipo, carga mental
+            por proyecto.
+
+            Tomá decisiones basadas en datos y prevení la saturación antes de que impacte en el rendimiento.</dd>
+        </div>
+
+        <div class="relative pl-9">
+          <dt class="font-semibold text-gray-900">
+            <svg class="absolute top-1 left-0 h-5 w-5 text-indigo-500" x-description="Heroicon name: mini/check"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Rendimiento vs carga mental
+          </dt>
+          <dd class="mt-2">Compará el rendimiento de un usuario o equipo con la carga mental exigida.
+            Detectá situaciones donde el rendimiento es alto, pero la sobrecarga cognitiva pone en riesgo la
+            sostenibilidad a futuro.</dd>
+        </div>
+
+        <div class="relative pl-9">
+          <dt class="font-semibold text-gray-900">
+            <svg class="absolute top-1 left-0 h-5 w-5 text-indigo-500" x-description="Heroicon name: mini/check"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Interfaz intuitiva
+          </dt>
+          <dd class="mt-2">Diseñada para registrar tareas, proyectos y subtareas de forma rápida y natural, sin curvas
+            de aprendizaje largas ni configuraciones complejas.</dd>
+        </div>
+
+        <div class="relative pl-9">
+          <dt class="font-semibold text-gray-900">
+            <svg class="absolute top-1 left-0 h-5 w-5 text-indigo-500" x-description="Heroicon name: mini/check"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Fácil de entender desde el primer día
+          </dt>
+          <dd class="mt-2">Cada sección está explicada de forma clara para que el equipo comience a mejorar
+            productividad y prevenir sobrecarga mental desde el primer uso.</dd>
+        </div>
+
+        <div class="relative pl-9">
+          <dt class="font-semibold text-gray-900">
+            <svg class="absolute top-1 left-0 h-5 w-5 text-indigo-500" x-description="Heroicon name: mini/check"
+              xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Visualización flexible de tareas
+          </dt>
+          <dd class="mt-2">Visualizá el trabajo en distintos formatos como lista, Kanban y otras vistas, adaptándose al
+            estilo de trabajo de cada equipo.</dd>
+        </div>
+
+      </dl>
+    </div>
+  </div>
+</div>
+
+
+
+<!------------------------------------------------------------------------------------------>
+<div id="seccion" class="container relative flex flex-col justify-between h-full max-w-6xl px-10 mx-auto xl:px-0 mt-5">
+  <div class="text-center md:text-start mb-16 ">
+    <h2 class="text-2xl sm:text-3xl md:text-4xl/[66px] font-semibold max-w-xl text-blackd mb-4">
+      Roadmap de módulos BrainMind
+    </h2>
+  </div>
+  <div class="w-full">
+
+
+    <!----------------------------------------------------->
+    <div class="flex flex-col w-full mb-10 sm:flex-row">
+      <div class="w-full sm:w-1/2">
+        <div class="relative h-full ml-0 md:mr-10">
+          <div
+            class="bg-white h-64 p-8 rounded-2xl shadow-xl shadow-blue-800/50 transition-transform duration-500 hover:-translate-y-1"
+            data-animate="fadeInUp" style="animation-delay:0.4s">
+
+            <!-- Etiqueta "Disponible" -->
+            <div class="flex justify-end mb-6">
+              <span
+                class="text-sm font-medium text-white bg-gradient-to-l from-indigo-900 to-indigo-600 px-4 py-1 rounded-full cursor-pointer hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-sm">
+                Disponible
+              </span>
+            </div>
+
+            <!-- Contenido principal -->
+            <h3 class="text-xl font-semibold text-blue-900 mb-3">Gestión de Tareas + Carga Mental</h3>
+            <p class="text-gray-600 text-sm  leading-relaxed">
+              Organiza tus tareas mientras el sistema analiza la carga mental en tiempo real. Evita la sobrecarga,
+              distribuye mejor el esfuerzo y alcanza un flujo de trabajo sostenible.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="w-full sm:w-1/2">
+        <div class="relative h-full ml-0 md:mr-10">
+          <div
+            class="bg-white h-64 p-8 rounded-2xl shadow-xl shadow-blue-800/50 transition-transform duration-500 hover:-translate-y-1"
+            data-animate="fadeInUp" style="animation-delay:0.4s">
+
+            <!-- Etiqueta "Disponible" -->
+            <div class="flex justify-end mb-6">
+              <span
+                class="text-sm font-medium text-white bg-gradient-to-l from-indigo-900 to-indigo-600 px-4 py-1 rounded-full cursor-pointer hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-sm">
+                Disponible
+              </span>
+            </div>
+
+            <!-- Contenido principal -->
+            <h3 class="text-xl font-semibold text-blue-900 mb-3">Bloques de Tiempo Inteligentes</h3>
+            <p class="text-gray-600 text-sm  leading-relaxed">
+              Planificá tus jornadas según los picos de energía mental de cada persona. No solo medís el tiempo, lo
+              convertís en foco real y descanso efectivo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!---------------------------------------------->
+    <div class="flex flex-col w-full mb-10 sm:flex-row">
+      <div class="w-full mb-10 sm:mb-0 sm:w-1/2">
+        <div class="relative h-full ml-0 mr-0 sm:mr-10">
+          <div
+            class="bg-white h-64 p-8 rounded-2xl shadow-xl shadow-blue-800/50 transition-transform duration-500 hover:-translate-y-1"
+            data-animate="fadeInUp" style="animation-delay:0.4s">
+
+            <!-- Etiqueta "Disponible" -->
+            <div class="flex justify-end mb-6">
+              <span
+                class="text-sm font-medium text-white bg-gradient-to-l from-indigo-900 to-indigo-600 px-4 py-1 rounded-full cursor-pointer hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-sm">
+                Disponible
+              </span>
+            </div>
+
+            <!-- Contenido principal -->
+            <h3 class="text-xl font-semibold text-blue-900 mb-3">Dashboard</h3>
+            <p class="text-gray-600 text-sm  leading-relaxed">
+              Visualiza métricas, equipos y flujos desde una sola interfaz. BrainMind traduce datos de desempeño en
+              información útil para la toma de decisiones estratégicas.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="w-full mb-10 sm:mb-0 sm:w-1/2">
+        <div class="relative h-full ml-0 mr-0 sm:mr-10">
+          <div
+            class="bg-white h-64 p-8 rounded-2xl shadow-xl shadow-blue-800/50 transition-transform duration-500 hover:-translate-y-1"
+            data-animate="fadeInUp" style="animation-delay:0.4s">
+
+            <!-- Etiqueta "Disponible" -->
+            <div class="flex justify-end mb-6">
+              <span
+                class="text-sm font-medium text-white bg-gradient-to-l from-orange-600 to-orange-400 px-4 py-1 rounded-full cursor-pointer hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-sm">
+                En desarrollo
+              </span>
+            </div>
+
+            <!-- Contenido principal -->
+            <h3 class="text-xl font-semibold text-blue-900 mb-3">Inteligencia Artificial</h3>
+            <p class="text-gray-600 text-sm  leading-relaxed">
+              Mejora la cultura de tu empresa con reconocimiento gamificado, feedbacks continuos y encuestas
+              inteligentes
+              de medición del clima laboral, impulsando motivación, compromiso y bienestar cognitivo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!---------------------------------------------->
+    <!--------------------------------------------------------------->
+    <div class="flex flex-col w-full mb-10 sm:flex-row">
+      <div class="w-full sm:w-1/2">
+        <div class="relative h-full ml-0 md:mr-10">
+          <div
+            class="bg-white h-64 p-8 rounded-2xl shadow-xl shadow-blue-800/50 transition-transform duration-500 hover:-translate-y-1"
+            data-animate="fadeInUp" style="animation-delay:0.4s">
+
+            <!-- Etiqueta "Disponible" -->
+            <div class="flex justify-end mb-6">
+              <span
+                class="text-sm font-medium text-white bg-gradient-to-l from-gray-400 to-gray-600 px-4 py-1 rounded-full cursor-pointer hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-sm">
+                Proximamente
+              </span>
+            </div>
+
+            <!-- Contenido principal -->
+            <h3 class="text-xl font-semibold text-blue-900 mb-3">Cultura Empresarial</h3>
+            <p class="text-gray-600 text-sm  leading-relaxed">
+              Mejora la cultura de tu empresa con reconocimiento gamificado, feedbacks continuos y encuestas
+              inteligentes
+              de medición del clima laboral, impulsando motivación, compromiso y bienestar cognitivo.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="w-full sm:w-1/2">
+        <div class="relative h-full ml-0 md:mr-10">
+          <div
+            class="bg-white h-64 p-8 rounded-2xl shadow-xl shadow-blue-800/50 transition-transform duration-500 hover:-translate-y-1"
+            data-animate="fadeInUp" style="animation-delay:0.4s">
+
+            <!-- Etiqueta "Disponible" -->
+            <div class="flex justify-end mb-6">
+              <span
+                class="text-sm font-medium text-white bg-gradient-to-l from-gray-400 to-gray-600 px-4 py-1 rounded-full cursor-pointer hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-sm">
+                Proximamente
+              </span>
+            </div>
+
+            <!-- Contenido principal -->
+            <h3 class="text-xl font-semibold text-blue-900 mb-3">Trabajo Profundo</h3>
+            <p class="text-gray-600 text-sm  leading-relaxed">
+              Un espacio de trabajo diseñado para medir, entrenar y optimizar el enfoque cognitivo, reduciendo
+              distracciones y sobrecarga mental. Ayuda a alcanzar estados de concentración sostenida, potenciando la
+              eficiencia, claridad mental y rendimiento real.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!---------------------------------------------->
+  </div>
+</div>
+
+
+
+<!-- JS Scroll Animations -->
+
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const anim = entry.target.dataset.animate;
+        entry.target.classList.add(anim);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll("[data-animate]").forEach(el => observer.observe(el));
+</script>
+
+{% endblock %}
